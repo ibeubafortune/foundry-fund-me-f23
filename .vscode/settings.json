@@ -1,0 +1,8 @@
+{
+  "solidity.packageDefaultDependenciesContractsDirectory": "",
+  "solidity.packageDefaultDependenciesDirectory": "lib",
+  "solidity.remappings": [
+    "@chainlink/contracts=lib/chainlink-brownie-contracts/contracts/src/v0.8",
+    "forge-std=lib/forge-std/src"
+  ]
+}
